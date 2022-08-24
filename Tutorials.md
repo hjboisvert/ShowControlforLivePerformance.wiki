@@ -1,18 +1,18 @@
-# // Isadora 
+# Isadora 
 
 Download: https://troikatronix.com/
 
 
-# // Unity 
+# Unity 
 
 Download: https://www.unity.com/
 
 
-# // TouchDesigner 
+# TouchDesigner 
 
 Download: https://www.derivative.ca/
 
 
-# // Medialon 
+# Medialon 
 
 Download: https://medialon.com/
