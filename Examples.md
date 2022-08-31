@@ -38,7 +38,7 @@ On the stage, add OSC listener for the data you want to use (or multi-listener f
 
 Choose channels you want to experiment with to control audio or video.
 
-Example Patch: [Using Facial Expressions & Head Position to Control Objects] (https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
+Example Patch: [Using Facial Expressions & Head Position to Control Objects](https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
 **// TouchOSC:**
 
