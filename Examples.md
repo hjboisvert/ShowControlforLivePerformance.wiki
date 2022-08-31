@@ -12,7 +12,7 @@
 
 [Some Sample Actors to Get You Started](https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
-OSC Facetracker:
+**// OSC Facetracker:**
 
 [Download FaceTracker](https://github.com/kylemcdonald/ofxFaceTracker/releases)
 
@@ -40,6 +40,7 @@ Choose channels you want to experiment with to control audio or video.
 
 Example Patch: [Using Facial Expressions & Head Position to Control Objects](https://ufl.instructure.com/courses/447565/files/66309262?wrap=1)
 
+**// TouchOSC:**
 
 [Download TouchOSC](https://hexler.net/touchosc)
 
@@ -84,6 +85,8 @@ Choose channels you want to experiment to control audio or video.
 Add Assets (audio or video files) to the Media Library on the right.
 
 Example: [Use Controls as a Sound Mixer](https://ufl.instructure.com/courses/447565/files/66309361?wrap=1)
+
+**// GyrOSC:**
 
 [Download GyrOSC](https://apps.apple.com/us/app/gyrosc/id418751595)
 
