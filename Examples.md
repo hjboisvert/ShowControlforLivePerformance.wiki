@@ -128,9 +128,25 @@ Example: [Warp Video in 3D Using Gyroscope](https://drive.google.com/drive/u/1/
 
 [Open Web Link on your phone](https://eig.glowbox.io/) - Phone's IMU data (accelerometer, gyroscope & magnetometer) + Taps can be used inside Isadora as data streams 
 
-[Message Definition to Bring look for in Isadora OSC Listener or Multi-Listener](https://github.com/glowbox/EigRunSkipPlay)
+[Message Definition](https://github.com/glowbox/EigRunSkipPlay) to Bring look for in Isadora OSC Listener or Multi-Listener 
 
 Follow Steps above for Setting Up Network, Ports & Live Stream inside Isadora.
+
+Choose Stream Setup from the Communications menu. The Stream Select menu will already be set to Open Sound Control.
+
+Click the Auto-Detect Input checkbox to enable the auto-detect feature.
+
+Start moving your phone around. You should see some lines of information appear in the Isadora’s Stream Setup Window.
+
+Once the data is coming in, then renumber the ports, you’ll need these channel designations for your actors
+
+Once data is showing in Stream Set Up, close the window.
+
+On the stage, add OSC listener for the data you want to use (or multi-listener for all and add the total number of channels)
+
+Choose channels you want to experiment with to control audio or video
+
+Add video or audio assets to the Media Library.
 
 
 # Unity Code
