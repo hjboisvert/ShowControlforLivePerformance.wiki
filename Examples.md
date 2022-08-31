@@ -38,7 +38,7 @@ On the stage, add OSC listener for the data you want to use (or multi-listener f
 
 Choose channels you want to experiment with to control audio or video.
 
-Example Patch: [Using Facial Expressions & Head Position to Control Objects]()
+Example Patch: [Using Facial Expressions & Head Position to Control Objects] (https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
 **// TouchOSC:**
 
@@ -84,7 +84,7 @@ Choose channels you want to experiment to control audio or video.
 
 Add Assets (audio or video files) to the Media Library on the right.
 
-Example: [Use Controls as a Sound Mixer]()
+Example: [Use Controls as a Sound Mixer](https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
 **// GyrOSC:**
 
@@ -120,7 +120,7 @@ Choose channels you want to experiment with to control audio or video
 
 Add video or audio assets to the Media Library.
 
-Example: [Warp Video in 3D Using Gyroscope]()
+Example: [Warp Video in 3D Using Gyroscope](https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
 # Unity Code
 
