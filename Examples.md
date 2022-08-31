@@ -122,6 +122,17 @@ Add video or audio assets to the Media Library.
 
 Example: [Warp Video in 3D Using Gyroscope](https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
+// OSC Bridge for Run+Skip+Play
+
+[Download the Dev Bridge to your PC](https://github.com/glowbox/EigRunSkipPlay/releases/tag/0.1) - RUN
+
+[Open Web Link on your phone](https://eig.glowbox.io/) - Phone's IMU data (accelerometer, gyroscope & magnetometer) + Taps can be used inside Isadora as data streams 
+
+[Message Definition to Bring look for in Isadora OSC Listener or Multi-Listener](https://github.com/glowbox/EigRunSkipPlay)
+
+Follow Steps above for Setting Up Network, Ports & Live Stream inside Isadora.
+
+
 # Unity Code
 
 # TouchDesigner Operators
