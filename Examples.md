@@ -148,6 +148,85 @@ Choose channels you want to experiment with to control audio or video
 
 Add video or audio assets to the Media Library.
 
+## SDKs:
+
+[Kinect 1 (Links to an external site.)](https://www.microsoft.com/en-us/download/details.aspx?id=40278)
+
+[Drivers for V1 (Links to an external site.)](https://www.microsoft.com/en-us/download/details.aspx?id=40277)
+
+[Kinect 2 (Links to an external site.)](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
+
+[Drivers for v2 (Links to an external site.)](https://www.microsoft.com/en-us/download/details.aspx?id=44559)
+
+[Azure Kinect (Links to an external site.)](https://docs.microsoft.com/en-us/azure/kinect-dk/set-up-azure-kinect-dk)
+
+[Body Tracking SDK (Links to an external site.)](https://docs.microsoft.com/en-us/azure/kinect-dk/body-sdk-download)
+
+Isadora Plugins (only works with Kinect 1 & 2):
+
+[OpenNI Tracker (Links to an external site.)](https://troikatronix.com/add-ons/openni-tracker/)
+
+NB** MAC USERS, [Please download this new one from Isadora support (Links to an external site.)](https://troikatronix.com/add-ons/openni-tracker/) (bug fixed):
+
+NB** MAC USERS with M1/Silicon Chip (not INTEL), you'll need to download [Rosetta (Links to an external site.)](https://support.apple.com/en-us/HT211861). Then when opening Isadora, you'll have to right click and select Get Info > Open with Rosetta.
+
+NB** PC USERS, using Kinect v2, you need to copy the Masquerade.txt file into the plugins folder to get the skeletal data.
+
+##
+
+Set Up Steps:
+
+Download & install SDK for the Kinect you plan to use (1 or 2)
+
+Download Isadora Plugins (OpenNI Tracker above)
+
+Unzip the package to your desktop or another easily accessible folder on your computer
+
+Open Isadora and from the Help menu choose Open Plugins Folder > TroikaTronix Actor Plugins
+
+Copy the following three plugins from the unzipped folder into the actor plugins folder that appears:
+
+OpenNI Tracker.izzyplug
+Skeleton Decoder.izzyplug
+Skeleton Visualizer.izzyplug
+Restart Isadora
+
+The plugins are now installed and ready for use
+
+However, you'll need to close Isadora before you connect the Kinect.
+
+Connect the Kinect via USB.
+
+Add the OpenNI tracker actor to a new Scene
+
+Add a Projector Actor (by connecting the depth video output to the Projector input)
+
+Add a Skeleton Decoder (it will show you the first 3 fields, but if you want to see all the data coming in, you'll need to change the "channel" field from 3 to 15, then all 15 points with corresponding x, y & z values will open)
+
+Connect OpenNI tracker to the Skeleton Decoder Actor via Skeleton 1 (you'll need decoder for each Skeleton if you want to track more than one body, but you'll also need to change the "max bodies" field in the tracker; it can track up to 6)
+
+Choose Output > Show Stages or Output > Force Stage Preview to see the resulting image on the stage.
+
+The Depth Image & Skeleton from the camera appears.
+
+Sample Patches:
+
+[Basic Set Up](https://ufl.instructure.com/courses/447565/files/66497166?wrap=1)[ Download Basic Set Up](https://ufl.instructure.com/courses/447565/files/66497166/download?download_frd=1)
+
+[Silhouette Video ](https://ufl.instructure.com/courses/447565/files/66500595?wrap=1)[Download Silhouette Video](https://ufl.instructure.com/courses/447565/files/66500595/download?download_frd=1)
+
+[Position Change Video](https://ufl.instructure.com/courses/447565/files/66631988?wrap=1)[ Download Position Change Video](https://ufl.instructure.com/courses/447565/files/66631988/download?download_frd=1)
+
+[Absolute Value Trigger](https://ufl.instructure.com/courses/447565/files/66632003?wrap=1)[ Download Absolute Value Trigger](https://ufl.instructure.com/courses/447565/files/66632003/download?download_frd=1)
+
+[Distance Change Volume](https://ufl.instructure.com/courses/447565/files/66500483?wrap=1)[ Download Distance Change Volume](https://ufl.instructure.com/courses/447565/files/66500483/download?download_frd=1)
+
+[Hand Sound Mixer](https://ufl.instructure.com/courses/447565/files/66500508?wrap=1)[ Download Hand Sound Mixer](https://ufl.instructure.com/courses/447565/files/66500508/download?download_frd=1)
+
+[Arms Create Emoticons](https://ufl.instructure.com/courses/447565/files/66632059?wrap=1)[ Download Arms Create Emoticons](https://ufl.instructure.com/courses/447565/files/66632059/download?download_frd=1)
+
+[Voice Particle Generator](https://ufl.instructure.com/courses/447565/files/66632014?wrap=1)
+
 
 # Unity Code
 
