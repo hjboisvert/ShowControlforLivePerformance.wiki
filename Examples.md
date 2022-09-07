@@ -122,7 +122,7 @@ Add video or audio assets to the Media Library.
 
 Example: [Warp Video in 3D Using Gyroscope](https://drive.google.com/drive/u/1/folders/1MnK_KMTJuBrP97L5Tl23a0MkdA3a89E2)
 
-// OSC Bridge for Run+Skip+Play
+**// OSC Bridge for Run+Skip+Play**
 
 [Download the Dev Bridge to your PC](https://github.com/glowbox/EigRunSkipPlay/releases/tag/0.1) - RUN
 
@@ -172,8 +172,6 @@ NB** MAC USERS with M1/Silicon Chip (not INTEL), you'll need to download [Rosett
 
 NB** PC USERS, using Kinect v2, you need to copy the Masquerade.txt file into the plugins folder to get the skeletal data.
 
-##
-
 Set Up Steps:
 
 Download & install SDK for the Kinect you plan to use (1 or 2)
@@ -211,23 +209,21 @@ The Depth Image & Skeleton from the camera appears.
 
 Sample Patches:
 
-[Basic Set Up](https://ufl.instructure.com/courses/447565/files/66497166?wrap=1)
+[Basic Set Up](https://drive.google.com/file/d/1kdBPaOVE-MbavlKoNNRXfMd5Kgse6IyH/view?usp=sharing)
 
-[
+[Silhouette Video](https://drive.google.com/file/d/1Lj6DPMssKSMOsoxpk__Kxgdsb4YJdcZG/view?usp=sharing)
 
-[Silhouette Video](https://ufl.instructure.com/courses/447565/files/66500595?wrap=1)
+[Position Change Video](https://drive.google.com/file/d/1SNqzBI2gh8JcIPNBfJXbk53-LVw2PZ1W/view?usp=sharing)
 
-[Position Change Video](https://ufl.instructure.com/courses/447565/files/66631988?wrap=1)
+[Absolute Value Trigger](https://drive.google.com/file/d/1VtRSh1FFaquQf343D52wiFH8wMHKLzLx/view?usp=sharing)
 
-[Absolute Value Trigger](https://ufl.instructure.com/courses/447565/files/66632003?wrap=1)[ Download Absolute Value Trigger](https://ufl.instructure.com/courses/447565/files/66632003/download?download_frd=1)
+[Distance Change Volume](https://drive.google.com/file/d/1tPc2taQ9hR4wvpWN3GqereW8Om9X7gni/view?usp=sharing)
 
-[Distance Change Volume](https://ufl.instructure.com/courses/447565/files/66500483?wrap=1)
+[Hand Sound Mixer](https://drive.google.com/file/d/1guSvV6qQT5M9yT5qenZ2069t3mx7fDJh/view?usp=sharing)
 
-[Hand Sound Mixer](https://ufl.instructure.com/courses/447565/files/66500508?wrap=1)
+[Arms Create Emoticons](https://drive.google.com/file/d/19-msmr9Lgde4A6fMrw8YjzrAbeEYipi6/view?usp=sharing)
 
-[Arms Create Emoticons](https://ufl.instructure.com/courses/447565/files/66632059?wrap=1)
-
-[Voice Particle Generator](https://ufl.instructure.com/courses/447565/files/66632014?wrap=1)
+[Voice Particle Generator](https://drive.google.com/file/d/1-oJ90BP5kJ8-g7c-4_pZKl8QzZjJC7kW/view?usp=sharing)
 
 
 # Unity Code
