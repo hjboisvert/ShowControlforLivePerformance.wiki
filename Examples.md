@@ -225,6 +225,60 @@ Sample Patches:
 
 [Voice Particle Generator](https://drive.google.com/file/d/1-oJ90BP5kJ8-g7c-4_pZKl8QzZjJC7kW/view?usp=sharing)
 
+#
+
+[Emotibit DownloadLinks to an external site.](https://github.com/EmotiBit/ofxEmotiBit/releases/tag/v1.2.5)
+
+[Emotibit DocumentationLinks to an external site.](https://github.com/EmotiBit/EmotiBit_Docs)
+
+Steps:
+
+Download Emotibit above
+
+No install necessary - Just a folder with an Oscillator & a Data Parser
+
+Sign onto the local DLink-075 router (user & pw provided)
+
+If the wifi not set already on the Emotibit, you would need to take out the SD card, put it into USB card reader, then open the config file & change the user & pw to the details above
+
+Plug in lithium battery gentle (always use white feather, not wires)
+
+Press Reset button if you don’t see all the lights run through cycle
+
+Open Emotibit Oscillator
+
+Select the IP address associated with Emotibit Device from list (on the left)
+
+Select OSC from the Output List (on the right)
+
+Open Isadora
+
+Check to make sure the port is set to 12345 in Preferences > Midi/Net Tab
+
+Go to the Communication drop down & select Stream Set Up > Select OSC + check Auto Detect Input
+
+Once the data is coming in, then renumber the ports (you’ll need these channel designations to interface with your actors)
+
+Once data is showing in Stream Set Up, close the window
+
+On the stage, add OSC listener for the data you want to use (or multi-listener for all and add the total number of channels)
+
+Choose channels you want to use to control audio or video.
+
+Add Assets (audio or video files) to the Media Library on the right.
+
+Example Patch 1:  [Change the Sizes of the Dots Using Live Video & Sound](https://ufl.instructure.com/courses/447565/files/66308647?wrap=1)[Download Change the Sizes of the Dots Using Live Video & Sound](https://ufl.instructure.com/courses/447565/files/66308647/download?download_frd=1)
+
+Example Patch 2: [Using Loudness to Trigger Intensity Change in Visuals](https://ufl.instructure.com/courses/447565/files/66308683?wrap=1)[Download Using Loudness to Trigger Intensity Change in Visuals](https://ufl.instructure.com/courses/447565/files/66308683/download?download_frd=1)
+
+Challenge: Swap out the live audio with one variable from the live biophysical data, and control with the envelope
+
+Open the Patch
+
+Go to Input > Live Capture Setting > Select You Video Input > Select Your Sound Input (increase to 12+db)
+
+Hit Start Live Capture
+
 
 # Unity Code
 
