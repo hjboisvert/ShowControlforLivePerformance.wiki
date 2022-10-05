@@ -225,7 +225,7 @@ Sample Patches:
 
 [Voice Particle Generator](https://drive.google.com/file/d/1-oJ90BP5kJ8-g7c-4_pZKl8QzZjJC7kW/view?usp=sharing)
 
-#
+**//Emotibit**
 
 [Emotibit DownloadLinks to an external site.](https://github.com/EmotiBit/ofxEmotiBit/releases/tag/v1.2.5)
 
@@ -279,6 +279,43 @@ Go to Input > Live Capture Setting > Select You Video Input > Select Your Sound 
 
 Hit Start Live Capture
 
+**//OpenBCI**
+
+[Download OpenBCI GUI](https://docs.openbci.com/Software/OpenBCISoftware/GUIDocs/) for PC or Mac (scroll to the bottom of the page)
+Launch the OpenBCIGUI.exe File
+Start Stream (uplift corner)
+Keep “Time Series” Window on the Left
+Select “Power Band” Window for Upper Right (as a visual referent)
+From the Bottom Right drop down select "Networking”
+In the Protocol drop down on the Right inside the Networking Window select OSC from the drop down
+Under Stream 1
+Change Data Type to Band Power (delta, theta, alpha, beta, gamma) from the drop down. 
+Keep the IP at 127.0.0.1 (means its sending data locally to your computer)
+Change the Port to 12345 in Stream 1 if not already set to that
+The OSC address should remain /openbci (this the command Isadora will listen for)
+Toggle Filter ON
+Select Start OSC Stream
+Then, Open Isadora
+In Isadora Preferences change the Port 12345 in the Midi/Net Tab
+Save, close Isadora, Re-open
+Go to Communications > Stream Set Up > Auto-Detect Input (select it)
+You should see the same /openbci command
+Don’t forget to renumber ports (even though there is only one apparent channel)
+Create a multi-listener with 6 channels (one for each band above + an extra which I believe is an averaging feature)
+And voila… simulated brainwaves should be coming in.
+Now you can hook up some actors (control audio or video et al).
+// Bringing into Unity:
+Download extOSC package from the Asset Store
+Add OSC Manager via Game Object > extOSC > OSC Manager
+You'll need to define IP & Port here.
+Create an Empty Game Object - OSC_Data -  (we’ll add 5 data streams to this)
+Add a Component = Create a New Script - to define the Public variables - call it OSC_OpenBCI
+You’ll define the 5 data steams as "public float" variables (i.e. Beta, Alpha, Gamma et al). See Script example.
+Then you’ll need to add a Target by clicking the + sign.
+Add another Component = Receiver Reflection. You'll need to define your OSC address here (/openbci)
+Next, drag the OSC_OpenBCI Script from Inspector into Target of Receiver Reflection, then you can select any of the variables (theta, gamma et al) in the member.
+You’ll also need to change the IP for the Band Power to match the Receiver in Unity.
+It seems to add the aggregate, so I’ll need to figure out how to parse from the OpenBCI GUI.
 
 # Unity Code
 
