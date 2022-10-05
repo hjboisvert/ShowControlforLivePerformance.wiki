@@ -227,9 +227,9 @@ Sample Patches:
 
 **//Emotibit**
 
-[Emotibit DownloadLinks to an external site.](https://github.com/EmotiBit/ofxEmotiBit/releases/tag/v1.2.5)
+[Emotibit Download](https://github.com/EmotiBit/ofxEmotiBit/releases/tag/v1.2.5)
 
-[Emotibit DocumentationLinks to an external site.](https://github.com/EmotiBit/EmotiBit_Docs)
+[Emotibit Documentation](https://github.com/EmotiBit/EmotiBit_Docs)
 
 Steps:
 
