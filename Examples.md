@@ -341,7 +341,7 @@ You’ll define the 5 data steams as "public float" variables (i.e. Beta, Alph
 
 Then you’ll need to add a Target by clicking the + sign.
 
-Add another Component = Receiver Reflection. You'll need to define your OSC address here (/openbci)
+Add another Component = Float Reflection. You'll need to define your OSC address here (/openbci)
 
 Next, drag the OSC_OpenBCI Script from Inspector into Target of Receiver Reflection, then you can select any of the variables (theta, gamma et al) in the member.
 
